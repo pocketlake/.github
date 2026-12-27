@@ -11,6 +11,27 @@
 
 ---
 
+### Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pocketlake/cue">
+        <img src="https://raw.githubusercontent.com/pocketlake/cue/main/ui/assets/icons/AppIcon.png" alt="Cue" width="44" align="left" />
+      </a>
+      <strong><a href="https://github.com/pocketlake/cue">Cue</a></strong><br />
+      Frameless macOS Super Fn: on-device phoneme voice-intent engine + click-through cursor magnifier.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/pocketlake/tuck">
+        <img src="https://raw.githubusercontent.com/pocketlake/tuck/main/assets/icons/AppIcon.png" alt="Tuck" width="44" align="left" />
+      </a>
+      <strong><a href="https://github.com/pocketlake/tuck">Tuck</a></strong><br />
+      Minimalist native macOS desktop toolbox: mouse side-button remap, menu bar manager, snip &amp; pin, and keep-awake.
+    </td>
+  </tr>
+</table>
+
 ### What we care about
 
 - **Native first** — fast startup, low overhead, and interactions that feel right at home on the OS.
