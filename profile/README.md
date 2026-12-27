@@ -17,17 +17,17 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/pocketlake/cue">
-        <img src="https://raw.githubusercontent.com/pocketlake/cue/main/ui/assets/icons/AppIcon.png" alt="Cue" width="44" align="left" />
+        <img src="https://raw.githubusercontent.com/pocketlake/cue/main/ui/assets/icons/AppIcon.png" alt="Cue" width="48" align="left" />
       </a>
       <strong><a href="https://github.com/pocketlake/cue">Cue</a></strong><br />
-      Frameless macOS Super Fn: on-device phoneme voice-intent engine + click-through cursor magnifier.
+      Frameless macOS Super Fn: on-device voice intent &amp; cursor magnifier.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/pocketlake/tuck">
-        <img src="https://raw.githubusercontent.com/pocketlake/tuck/main/assets/icons/AppIcon.png" alt="Tuck" width="44" align="left" />
+        <img src="https://raw.githubusercontent.com/pocketlake/tuck/main/assets/icons/AppIcon.png" alt="Tuck" width="48" align="left" />
       </a>
       <strong><a href="https://github.com/pocketlake/tuck">Tuck</a></strong><br />
-      Minimalist native macOS desktop toolbox: mouse side-button remap, menu bar manager, snip &amp; pin, and keep-awake.
+      Minimalist macOS toolbox: mouse remap, menu bar, snip &amp; pin.
     </td>
   </tr>
 </table>
