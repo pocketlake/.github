@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 1024 1024">
+<title>PocketLake · Favicon</title>
+<defs>
+  <clipPath id="pl-fav-clip"><rect x="32" y="32" width="960" height="960" rx="224"/></clipPath>
+  <radialGradient id="pl-fav-sky" cx="0.24" cy="-0.14" r="1.22">
+    <stop offset="0%" stop-color="#F2F7FF"/>
+    <stop offset="36%" stop-color="#B8D5FF"/>
+    <stop offset="70%" stop-color="#6093FA"/>
+    <stop offset="100%" stop-color="#2242B5"/>
+  </radialGradient>
+  <radialGradient id="pl-fav-water" cx="0.5" cy="0.18" r="0.96">
+    <stop offset="0%" stop-color="#224975"/>
+    <stop offset="40%" stop-color="#112748"/>
+    <stop offset="100%" stop-color="#050D1E"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#pl-fav-clip)">
+  <rect width="1024" height="1024" fill="url(#pl-fav-sky)"/>
+  <circle cx="512" cy="340" r="132" fill="#F2FBFF"/>
+  <path d="M0 1024 V524 C236 582 384 606 512 606 C640 606 788 582 1024 524 V1024 Z" fill="url(#pl-fav-water)"/>
+  <rect x="312" y="672" width="400" height="44" rx="22" fill="#DDF9FF"/>
+  <rect x="404" y="756" width="216" height="34" rx="17" fill="#A8ECFF" opacity="0.82"/>
+</g>
+</svg>

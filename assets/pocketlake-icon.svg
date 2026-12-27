@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>PocketLake · Icon (Squircle)</title>
+<defs>
+  <filter id="pl-sq-soft" x="-200" y="-200" width="1424" height="1424" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="pl-sq-cast" x="-200" y="-200" width="1424" height="1424" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="16"/></filter>
+  <filter id="pl-sq-bloom" x="-200" y="-200" width="1424" height="1424" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="34"/></filter>
+  <clipPath id="pl-sq-stage"><path d="M512 100 H629 C727 100 776 100 826 128 C855 144 880 169 896 198 C924 248 924 297 924 395 V629 C924 727 924 776 896 826 C880 855 855 880 826 896 C776 924 727 924 629 924 H395 C297 924 248 924 198 896 C169 880 144 855 128 826 C100 776 100 727 100 629 V395 C100 297 100 248 128 198 C144 169 169 144 198 128 C248 100 297 100 395 100 Z"/></clipPath>
+  <clipPath id="pl-sq-lake"><path d="M80 985 V528 C255 574 388 594 512 594 C636 594 769 574 944 528 V985 Z"/></clipPath>
+  <radialGradient id="pl-sq-sky" cx="0.26" cy="-0.18" r="1.2">
+    <stop offset="0%" stop-color="#F2F7FF"/>
+    <stop offset="36%" stop-color="#B8D5FF"/>
+    <stop offset="68%" stop-color="#6496FA"/>
+    <stop offset="100%" stop-color="#2444B8"/>
+  </radialGradient>
+  <radialGradient id="pl-sq-water" cx="0.5" cy="0.18" r="0.95">
+    <stop offset="0%" stop-color="#244B76"/>
+    <stop offset="34%" stop-color="#122A4C"/>
+    <stop offset="72%" stop-color="#091831"/>
+    <stop offset="100%" stop-color="#040C1C"/>
+  </radialGradient>
+  <linearGradient id="pl-sq-trim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#9BD3FF"/>
+    <stop offset="28%" stop-color="#3E7BC0"/>
+    <stop offset="100%" stop-color="#08142A"/>
+  </linearGradient>
+  <linearGradient id="pl-sq-moon" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="60%" stop-color="#DCF4FF"/>
+    <stop offset="100%" stop-color="#8ED8FF"/>
+  </linearGradient>
+  <linearGradient id="pl-sq-ripple" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8BE2FF" stop-opacity="0.28"/>
+    <stop offset="50%" stop-color="#EAFBFF" stop-opacity="1"/>
+    <stop offset="100%" stop-color="#8BE2FF" stop-opacity="0.28"/>
+  </linearGradient>
+  <linearGradient id="pl-sq-rim" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".62"/>
+    <stop offset="9%" stop-color="#FFFFFF" stop-opacity=".25"/>
+    <stop offset="42%" stop-color="#FFFFFF" stop-opacity=".04"/>
+    <stop offset="85%" stop-color="#FFFFFF" stop-opacity=".025"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity=".16"/>
+  </linearGradient>
+  <linearGradient id="pl-sq-baseShadow" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="74%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity=".38"/>
+  </linearGradient>
+</defs>
+<g filter="url(#pl-sq-cast)" opacity="0.19"><g transform="translate(0 16)"><path d="M512 100 H629 C727 100 776 100 826 128 C855 144 880 169 896 198 C924 248 924 297 924 395 V629 C924 727 924 776 896 826 C880 855 855 880 826 896 C776 924 727 924 629 924 H395 C297 924 248 924 198 896 C169 880 144 855 128 826 C100 776 100 727 100 629 V395 C100 297 100 248 128 198 C144 169 169 144 198 128 C248 100 297 100 395 100 Z" fill="#121C27"/></g></g>
+<g filter="url(#pl-sq-soft)" opacity="0.14"><g transform="translate(0 4)"><path d="M512 100 H629 C727 100 776 100 826 128 C855 144 880 169 896 198 C924 248 924 297 924 395 V629 C924 727 924 776 896 826 C880 855 855 880 826 896 C776 924 727 924 629 924 H395 C297 924 248 924 198 896 C169 880 144 855 128 826 C100 776 100 727 100 629 V395 C100 297 100 248 128 198 C144 169 169 144 198 128 C248 100 297 100 395 100 Z" fill="#121C27"/></g></g>
+<g clip-path="url(#pl-sq-stage)">
+  <rect x="80" y="80" width="864" height="864" fill="url(#pl-sq-sky)"/>
+  <g filter="url(#pl-sq-bloom)" opacity="0.56"><circle cx="512" cy="368" r="120" fill="#FFFFFF"/></g>
+  <circle cx="512" cy="368" r="108" fill="url(#pl-sq-moon)"/>
+  <g filter="url(#pl-sq-bloom)" opacity="0.32"><g transform="translate(0 -8)"><path d="M80 985 V528 C255 574 388 594 512 594 C636 594 769 574 944 528 V985 Z" fill="#14377A"/></g></g>
+  <path d="M80 985 V528 C255 574 388 594 512 594 C636 594 769 574 944 528 V985 Z" fill="url(#pl-sq-water)"/>
+  <g clip-path="url(#pl-sq-lake)">
+    <path d="M80 985 V528 C255 574 388 594 512 594 C636 594 769 574 944 528 V985 Z" fill="none" stroke="url(#pl-sq-trim)" stroke-width="10"/>
+    <g filter="url(#pl-sq-cast)" opacity="0.30"><ellipse cx="512" cy="672" rx="185" ry="26" fill="#70D6FF"/></g>
+    <rect x="358" y="654" width="308" height="28" rx="14" fill="url(#pl-sq-ripple)"/>
+    <rect x="418" y="718" width="188" height="22" rx="11" fill="url(#pl-sq-ripple)" opacity="0.74"/>
+    <rect x="464" y="774" width="96" height="16" rx="8" fill="url(#pl-sq-ripple)" opacity="0.44"/>
+  </g>
+  <path d="M512 100 H629 C727 100 776 100 826 128 C855 144 880 169 896 198 C924 248 924 297 924 395 V629 C924 727 924 776 896 826 C880 855 855 880 826 896 C776 924 727 924 629 924 H395 C297 924 248 924 198 896 C169 880 144 855 128 826 C100 776 100 727 100 629 V395 C100 297 100 248 128 198 C144 169 169 144 198 128 C248 100 297 100 395 100 Z" fill="none" stroke="url(#pl-sq-baseShadow)" stroke-width="13" stroke-linejoin="round"/>
+  <g transform="translate(3 3) scale(.99414)"><path d="M512 100 H629 C727 100 776 100 826 128 C855 144 880 169 896 198 C924 248 924 297 924 395 V629 C924 727 924 776 896 826 C880 855 855 880 826 896 C776 924 727 924 629 924 H395 C297 924 248 924 198 896 C169 880 144 855 128 826 C100 776 100 727 100 629 V395 C100 297 100 248 128 198 C144 169 169 144 198 128 C248 100 297 100 395 100 Z" fill="none" stroke="url(#pl-sq-rim)" stroke-width="5" stroke-linejoin="round"/></g>
+</g>
+</svg>
